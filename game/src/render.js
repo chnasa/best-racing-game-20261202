@@ -510,7 +510,9 @@ function drawCountdown(ctx, race) {
   ctx.strokeText(label, VIEW_W / 2, VIEW_H / 2 + 30);
   ctx.fillText(label, VIEW_W / 2, VIEW_H / 2 + 30);
   ctx.font = 'bold 22px sans-serif';
-  ctx.fillText('hold UP to launch', VIEW_W / 2, VIEW_H / 2 + 140);
+  // Moved up into the empty infield between the lamps and the big number:
+  // at the old spot (VIEW_H/2 + 140) it sat on top of the grid cars.
+  ctx.fillText('hold UP to launch', VIEW_W / 2, VIEW_H / 2 - 75);
 }
 
 function drawTitle(ctx, race) {
